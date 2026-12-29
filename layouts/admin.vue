@@ -3,7 +3,7 @@
     <aside class="bg-midnight text-chalk w-64 fixed top-0 left-0 h-full flex flex-col">
       <div class="px-6 py-6 border-b border-chalk/10">
         <NuxtLink to="/admin" class="text-xl font-display font-bold text-chalk hover:text-amber transition-colors duration-200">
-          Boys & Toys
+          Men & Toys
         </NuxtLink>
         <p class="text-[10px] font-body tracking-[0.18em] uppercase text-chalk/30 mt-1">Administration</p>
       </div>
@@ -87,7 +87,7 @@
   </div>
 
   <div v-if="isMobile" class="fixed inset-0 z-50 bg-midnight flex flex-col items-center justify-center gap-8 px-8 text-center">
-    <p class="text-xl font-display font-bold text-chalk tracking-wide">Boys & Toys</p>
+    <p class="text-xl font-display font-bold text-chalk tracking-wide">Men & Toys</p>
     <Monitor :size="48" class="text-chalk/20" />
     <p class="text-sm font-body text-chalk/60 leading-relaxed max-w-xs">
       L'interface d'administration est disponible uniquement sur ordinateur

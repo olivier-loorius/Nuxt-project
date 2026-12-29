@@ -11,7 +11,7 @@
             Introduction
           </h2>
           <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
-            Chez Boys & Toys, nous prenons votre confidentialité très au sérieux. Cette politique de
+            Chez Men & Toys, nous prenons votre confidentialité très au sérieux. Cette politique de
             confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos
             informations personnelles.
           </p>

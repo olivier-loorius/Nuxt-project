@@ -105,7 +105,7 @@ if (!product.value) {
 }
 
 useSeoMeta({
-  title: () => `${product.value!.name} — Boys & Toys`,
+  title: () => `${product.value!.name} — Men & Toys`,
   description: () => product.value!.description,
 })
 </script>

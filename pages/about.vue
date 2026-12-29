@@ -8,7 +8,7 @@
         Page à propos en construction...
       </p>
       <p class="text-midnight/60">
-        Cette page contiendra les informations sur Boys & Toys, notre histoire, nos valeurs et notre équipe.
+        Cette page contiendra les informations sur Men & Toys, notre histoire, nos valeurs et notre équipe.
       </p>
     </div>
   </div>

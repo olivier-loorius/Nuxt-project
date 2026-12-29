@@ -7,7 +7,7 @@
       <div class="container mx-auto px-6 h-full">
         <div class="flex items-center justify-between h-full">
           <NuxtLink :to="localePath('/')" class="text-2xl font-bold font-display text-midnight hover:scale-105 transition-transform duration-200 lg:absolute lg:left-1/2 lg:-translate-x-1/2">
-            Boys & Toys
+            Men & Toys
           </NuxtLink>
           <div class="hidden lg:flex items-center gap-2">
             <button class="icon-btn" :aria-label="$t('aria.searchButton')" @click="showSearch = true">
