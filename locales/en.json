@@ -40,7 +40,7 @@
   },
   "pages": {
     "nouveautes": "New Arrivals",
-    "nouveautes_description": "Discover the latest Boys & Toys arrivals: masturbators, cock rings, prostate stimulators and more. Discreet delivery within 48h.",
+    "nouveautes_description": "Discover the latest Men & Toys arrivals: masturbators, cock rings, prostate stimulators and more. Discreet delivery within 48h.",
     "best-sellers": "Best Sellers",
     "categories": "Categories",
     "lingerie": "Lingerie",
@@ -205,7 +205,7 @@
     },
     "contact": {
       "title": "Contact",
-      "email": "contact{'@'}boysandtoys.fr",
+      "email": "Any questions?\nWrite to us",
       "phone": "+33 1 23 45 67 89"
     },
     "trust": {
@@ -242,8 +242,8 @@
     "close": "Close",
     "login": "Login",
     "register": "Sign up",
-    "login_subtitle": "Access your Boys & Toys account",
-    "register_subtitle": "Join the Boys & Toys community",
+    "login_subtitle": "Access your Men & Toys account",
+    "register_subtitle": "Join the Men & Toys community",
     "email": "Email",
     "email_placeholder": "your{'@'}email.com",
     "email_required": "Email required",

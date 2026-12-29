@@ -62,6 +62,6 @@ const favoriteProducts = computed(() =>
 )
 
 useSeoMeta({
-  title: () => `${t('favorites.title')} — Boys & Toys`,
+  title: () => `${t('favorites.title')} — Men & Toys`,
 })
 </script>

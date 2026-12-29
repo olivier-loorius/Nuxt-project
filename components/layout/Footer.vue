@@ -6,14 +6,14 @@
           <NuxtLink to="/" class="inline-block mb-3">
             <!-- <NuxtImg
               src="/Logo.png"
-              alt="Boys & Toys Logo"
+              alt="Men & Toys Logo"
               width="32"
               height="32"
               class="mx-auto md:mx-0"
             /> -->
           </NuxtLink>
           <h2 class="text-xl font-display font-bold text-white mb-2">
-            Boys & Toys
+            Men & Toys
           </h2>
           <p class="text-sm font-body text-white/50 leading-relaxed">
             {{ $t('footer.tagline') }}
@@ -76,8 +76,8 @@
             </h3>
             <div class="space-y-2">
               <a href="mailto:contact@boysandtoys.fr" class="flex items-center gap-2 text-sm font-body hover:text-amber transition-colors duration-300">
-                <Mail class="h-4 w-4 text-amber/60 hover:text-amber transition-colors duration-300" />
-                <span>{{ $t('footer.contact.email') }}</span>
+                <Mail class="shrink-0 h-4 w-4 text-amber/60 hover:text-amber transition-colors duration-300" />
+                <span class="whitespace-pre-line">{{ $t('footer.contact.email') }}</span>
               </a>
               <a href="tel:+33123456789" class="flex items-center gap-2 text-sm font-body hover:text-amber transition-colors duration-300">
                 <Phone class="h-4 w-4 text-amber/60 hover:text-amber transition-colors duration-300" />
@@ -135,7 +135,7 @@
 
       <div class="relative py-3 pb-4 mt-4 border-t border-white/5 flex flex-col md:flex-row items-center md:items-start text-center gap-3">
         <p class="text-xs text-white/30 mb-2 md:mb-0 md:flex-1 md:text-center">
-          © {{ currentYear }} Boys & Toys. {{ $t('footer.copyright') }}
+          © {{ currentYear }} Men & Toys. {{ $t('footer.copyright') }}
         </p>
         <button
           @click="openCookieSettings"

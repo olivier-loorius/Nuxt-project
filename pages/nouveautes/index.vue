@@ -92,7 +92,7 @@ const { data: allProducts } = await useAsyncData('products-nouveautes', async ()
 })
 
 useSeoMeta({
-  title: () => `${t('pages.nouveautes')} — Boys & Toys`,
+  title: () => `${t('pages.nouveautes')} — Men & Toys`,
   description: () => t('pages.nouveautes_description'),
 })
 
