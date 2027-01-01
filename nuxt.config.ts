@@ -62,6 +62,13 @@ export default defineNuxtConfig({
         { name: "viewport", content: "width=device-width, initial-scale=1" },
       ],
       link: [
+        { rel: "icon", href: "/favicon.ico?v=2", sizes: "32x32" },
+        { rel: "icon", href: "/favicon.svg?v=2", type: "image/svg+xml" },
+        {
+          rel: "apple-touch-icon",
+          href: "/apple-touch-icon.png?v=2",
+          sizes: "180x180",
+        },
         {
           rel: "preload",
           as: "font",

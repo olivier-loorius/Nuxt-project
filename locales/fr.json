@@ -74,18 +74,25 @@
     "ctaBuy": "Acheter maintenant",
     "buy": "Acheter",
     "slide1": {
-      "title": "Satisfyer Power\nMasturbator Connect App",
-      "description": "89,95 €",
+      "eyebrow": "LELO · Masturbateur",
+      "title": "F1S™ V2",
+      "subtitle": "Ondes soniques, pilotage par application",
+      "price": "199 €",
       "cta": "Découvrir"
     },
     "slide2": {
-      "title": "Coffret Découverte Essentiel",
-      "description": "Tout ce dont vous avez besoin pour commencer en toute sérénité",
+      "tab": "Lubrifiant",
+      "eyebrow": "BUTTR · Lubrifiant",
+      "title": "Fist Gel",
+      "subtitle": "Gel lubrifiant",
+      "price": "21,99 €",
       "cta": "Découvrir"
     },
     "slide3": {
-      "title": "Gamme Performance +",
-      "description": "Innovation technique et design pour des sensations inédites",
+      "eyebrow": "SATISFYER · Anneau pénien",
+      "title": "Bullseye",
+      "subtitle": "Anneau vibrant et ajustable",
+      "price": "41,99 €",
       "cta": "Découvrir"
     },
     "usp": {

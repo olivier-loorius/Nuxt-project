@@ -74,18 +74,25 @@
     "ctaBuy": "Buy now",
     "buy": "Buy",
     "slide1": {
-      "title": "Satisfyer Power\nMasturbator Connect App",
-      "description": "89,95 €",
+      "eyebrow": "LELO · Masturbator",
+      "title": "F1S™ V2",
+      "subtitle": "Sonic waves, app control",
+      "price": "€199",
       "cta": "Discover"
     },
     "slide2": {
-      "title": "Essential Discovery Box",
-      "description": "Everything you need to get started with confidence",
+      "tab": "Lubricant",
+      "eyebrow": "BUTTR · Lubricant",
+      "title": "Fist Gel",
+      "subtitle": "Lubricating gel",
+      "price": "€21.99",
       "cta": "Discover"
     },
     "slide3": {
-      "title": "Performance + Range",
-      "description": "Technical innovation and design for unprecedented sensations",
+      "eyebrow": "SATISFYER · Cock ring",
+      "title": "Bullseye",
+      "subtitle": "Adjustable vibrating ring",
+      "price": "€41.99",
       "cta": "Discover"
     },
     "usp": {

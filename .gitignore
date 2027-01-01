@@ -26,3 +26,8 @@ nul
 
 # Lighthouse reports
 lighthouse-report.*
+
+.vercel
+
+_archive/
+video-audit.md
